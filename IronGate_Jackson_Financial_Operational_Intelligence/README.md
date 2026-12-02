@@ -1,0 +1,4 @@
+# IronGate Healthcare Financial & Operational Intelligence
+Independent demonstration prepared for Jackson Health System. No real patient data or internal policies. Six modules, 250,000 synthetic encounters, six fictional facilities, 15 departments, 24 months, 15 fictional guidance documents. Cost and reimbursement represent two ledger-like amounts per encounter rather than a separate transaction table. Daily expense series is independently simulated. Models use chronological holdout, not production validation. No actual Cortex calls. Never use financial scores to limit care.
+
+Run from extracted folder: `python -m venv .venv`, then on Windows ` .\.venv\Scripts\python.exe -m pip install -r requirements.txt` and ` .\.venv\Scripts\python.exe -m streamlit run app.py` (omit leading spaces). For Streamlit Community Cloud: upload files to private GitHub repository, branch main, entrypoint app.py. No secrets required.
